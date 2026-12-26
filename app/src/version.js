@@ -1,0 +1,41 @@
+// version.js — sichtbarer Build-Stempel (Deploy-Kontrolle) + App-Version & Changelog.
+export const BUILD = "2026-12-24-v3.0-a2 · preview 6241e93";
+export const APP_VERSION = "3.0-a2";
+
+// Changelog (neueste zuerst) — im Guide angezeigt.
+export const CHANGELOG = [
+  { v: "v3.0-a2", txt: "Please open the app on all your phones soon, so that they update close together. Until a phone is updated, don’t edit or delete starter recipes on it: a starter recipe deleted there may come back once, in English (just delete it again), and an edited one can end up half German, half English. What’s new: Citchen is now English only. Starter recipes switch to English once, unless you changed their name, ingredients, steps or tips; those and your own recipes stay as written, and so do your notes, ratings, ♥ and photos, and your previous recipe file is kept in Google Drive as “rezepte.de-backup.json”. The start page answers “What can I cook now?” from your Stock, and search, filters and + sit at the bottom within reach of your thumb. With AND selected, filters such as “≤ 15 min” and “Everyday” now show only recipes that match both. A short tour shows new users around (☰ menu → tour). AI settings have their own page that tests your key, and you can capture a whole pile of cookbook photos in one go. Shopping list: it understands English recipe lines, “onion” at home no longer hides “spring onions”, and different products keep their own row. The ingredient list grew from 150 to 448. Step timers no longer mistake words for hours, and saving a recipe form no longer overwrites a change made on another device. On Android, long-press the app icon for Shopping list, Assistant and Add a recipe. Cook-Match is gone." },
+  { v: "v3.0-a1", txt: "New address: the app is now called Citchen and lives at citchen.de/app, with a landing page and a privacy policy; old links are redirected. Recipe form: ingredients have amount, unit and name with suggestions, and amounts such as “1/2”, “½” or “2–3” are kept. Shopping list: the same ingredient ends up in one row, even when it is spelled differently. Cooking mode: timer chips stay put while you tap them." },
+  { v: "v2.22", txt: "New filters for high protein, under 500 kcal and low carb. Editing a starter recipe makes it your own version; ♥, stars, notes and photos never do. Safer saving to Google Drive when the connection drops." },
+  { v: "v2.21", txt: "Recipes show estimated calories per serving. The assistant knows your nutrition goal. Cooking mode: bigger timer buttons, and timers from other steps show as a chip." },
+  { v: "v2.20", txt: "The assistant can delete your own recipes, only after you confirm; starter recipes are safe from it. New: a move helper for your settings and stock, a nutrition goal in your cooking profile, and more known ingredients." },
+  { v: "v2.19", txt: "The assistant can suggest changes to a recipe; nothing is saved until you confirm. Importing a file you exported yourself no longer creates duplicates." },
+  { v: "v2.18", txt: "Share and back up recipes: export a file you can import again, or readable text. The import shows what is new and never overwrites anything. Cooking mode remembers your servings, and step timers keep running when you change steps." },
+  { v: "v2.17", txt: "Find recipes faster: sort by newest, last cooked, most cooked, favorites or A–Z, search with several words, and filter by 15, 30 or 60 minutes." },
+  { v: "v2.16.2", txt: "The app asks first if Google Drive would remove 5 or more recipes (or a fifth of your collection) at once." },
+  { v: "v2.16.1", txt: "Updates always arrive as a whole, never as a mix of old and new. You see a new version by the second time you open the app." },
+  { v: "v2.16", txt: "Newer, cheaper AI model for photos and links, cheaper chats, and a usage view in the AI settings. Only numbers are stored, and only on this device." },
+  { v: "v2.15b", txt: "Friends link: more stable, and suggestions never count twice." },
+  { v: "v2.16b", txt: "Shopping list: every item shows where it came from, you see what is new since your last visit, and every change can be undone." },
+  { v: "v2.15.3", txt: "Shopping list: one item, one row. What you have in stock no longer lands on the list." },
+  { v: "v2.15.2", txt: "Fixed: an old shopping list item could multiply and come back after being deleted." },
+  { v: "v2.15.1", txt: "Safer with Google Drive: the app reads Drive before every save and merges recipe by recipe. A damaged file is never taken over." },
+  { v: "v2.15", txt: "Recipes and shopping list now sync through the same, well-tested engine." },
+  { v: "v2.14.1", txt: "Fixed: saving a recipe could fail after visiting Settings." },
+  { v: "v2.14", txt: "Friends link: friends can add to your shopping list without the app or a Google account." },
+  { v: "v2.13", txt: "Ingredients have icons everywhere. Recipe capture shows its progress where you tapped, and AI ideas follow your cooking profile." },
+  { v: "v2.12", txt: "New bar at the bottom: recipes, stock, shopping, plan and assistant are one tap away." },
+  { v: "v2.11", txt: "Shared shopping list fixed: deleted and ticked items reach your partner reliably. A sync card shows where your list is stored." },
+  { v: "v2.10.1", txt: "Fixed: the app did not start after the last update." },
+  { v: "v2.10", txt: "Share your shopping list with your partner through Google Drive." },
+  { v: "v2.9", txt: "Cuisine, season and “last cooked” appear in the language of the app." },
+  { v: "v2.8", txt: "Share the shopping list as text, sorted by aisle." },
+  { v: "v2.7", txt: "Changes made offline are no longer overwritten silently. Buttons are larger and work with screen readers." },
+  { v: "v2.6", txt: "Tap 🍳 at the top left to return to the cookbook from anywhere." },
+  { v: "v2.5", txt: "The assistant suggests dishes from what you have in stock. AI features explain why they are paused without a key or offline." },
+  { v: "v2.4", txt: "Combine several filters, with an AND/OR switch between groups." },
+  { v: "v2.3", txt: "The starter recipes appear in the language of the app." },
+  { v: "v2.2", txt: "Capture several recipes at once, edit your cooking profile, add stock items by icon, and sort or clear the shopping list." },
+  { v: "v2.1", txt: "Recipe capture from photos and links with AI, stock with a fridge scan, and an in-app guide." },
+  { v: "v2.0", txt: "Rebuilt to work offline: cookbook, cooking mode, meal plan, shopping list and AI assistant with your own key." },
+];
